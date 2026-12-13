@@ -1,2 +1,2 @@
-Blinkit_clone
-this is blinkit clone by using HTML and CSS
+Blinkit_clone ->
+   this is blinkit clone by using HTML and CSS
